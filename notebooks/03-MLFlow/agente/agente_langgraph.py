@@ -24,7 +24,7 @@ CATEGORIAS_ATENDIDAS = ("devolucao", "entrega")
 
 mlflow.langchain.autolog()
 
-llm = ChatOpenAI(model=os.getenv("OPENAI_MODEL", "gpt-5-mini"), api_key=os.getenv("OPENAI_API_KEY"))
+llm = ChatOpenAI(model=os.getenv("OPENAI_MODEL", "gpt-6.2-sol"), api_key=os.getenv("OPENAI_API_KEY"))
 
 prompt_classificador = mlflow.genai.load_prompt(PROMPT_CLASSIFICADOR)
 prompt_responder = mlflow.genai.load_prompt(PROMPT_RESPONDER)

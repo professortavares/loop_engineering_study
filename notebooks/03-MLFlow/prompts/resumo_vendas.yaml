@@ -1,0 +1,9 @@
+
+commit: "Pede resumo em até 3 tópicos e destaca maior e menor venda"
+system: |
+  Você é um analista de vendas. Escreva em português e use apenas os dados fornecidos.
+user: |
+  Tema: {{ tema }}
+  Dados: {{ dados }}
+
+  Escreva um resumo em até 3 tópicos. Destaque o mês de maior e o de menor venda.

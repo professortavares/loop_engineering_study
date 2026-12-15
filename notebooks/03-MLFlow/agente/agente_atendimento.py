@@ -17,7 +17,7 @@ class AgenteAtendimento(ChatModel):
     def load_context(self, context):
         config = context.model_config or {}
         self.instrucao = config["instrucao"]
-        self.modelo = config.get("modelo", "gpt-5-mini")
+        self.modelo = config.get("modelo", "gpt-6.2-sol")
         self.cliente = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
     def predict(self, context, messages: list[ChatMessage], params: ChatParams) -> ChatCompletionResponse:
