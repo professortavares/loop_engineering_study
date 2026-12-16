@@ -227,3 +227,6 @@ mlflow.db
 mlflow.db-*
 mlruns/
 mlartifacts/
+
+# RAG (notebook 06-RAG): dados do Qdrant
+notebooks/06-RAG/qdrant_storage/
